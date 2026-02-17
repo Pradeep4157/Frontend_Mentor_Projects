@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+  <title>Document</title>
+  <style>
+    *{
+      box-sizing : border-box;
+    }
+    body {
+      font-family : 'Outfit', sans-serif;
+    }
+    .title { 
+      font-weight : 700;
+    }
+    #greyParent{
+      background-color : hsl(216, 15%, 48%);
+      display : flex;
+      justify-content : center;
+      padding :10px;
+
+    }
+    #whiteParent {
+      background-color : hsl(212, 45%, 89%);
+      padding: 20px;
+      
+    }
+    
+    p{
+      font-size : 15px;
+      font-weight : 400;
+    }
+    .qr-code { 
+      border-radius : 15px;
+    }
+    
+  </style>
+</head>
+<body>
+  <div id="differentParent">
+    <div id = "greyParent">
+      <div id="whiteParent">
+        <div id="allThings">
+          <img src = "images/image-qr-code.png" class = "qrCode">
+          <h2 class = "title">Improve your front-end skills by building 
+            projects
+          </h2>
+        </div>
+        <p>Scan the QR code to visit Frontend Mentor and take your coding
+          skills to the next level
+        </p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
